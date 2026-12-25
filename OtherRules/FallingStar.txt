@@ -65,7 +65,7 @@
 @@||log.dailygn.com^
 @@||log.snssdk.com^
 @@||logupdate.avlyun.sec.miui.com^
-@@||m.sm.cn^
+@@||m.sm.cn^$denyallow=dns.m.sm.cn
 @@||mapi.bestpay.com.cn^
 @@||mcc.inf.miui.com^
 @@||miav-cse.avlyun.com^
@@ -100,7 +100,7 @@
 @@||srv.android.shouji.sogou.com^
 @@||static.fengkongcloud.com^
 @@||szlong.weixin.qq.com^
-@@||tapapis.cn^
+@@||tapapis.cn^$denyallow=adn.tapapis.cn
 @@||tdid.m.qq.com^
 @@||tnc3-alisc1.snssdk.com^
 @@||toblog.ctobsnssdk.com^
