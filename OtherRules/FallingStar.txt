@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
 ! Title: Falling Star
-! Update Time: 2026-11-14
+! Update Time: 2026-12-25
 
 @@||*-album.uc.cn^
 @@||*-api.uc.cn^
@@ -9,9 +9,12 @@
 @@||ac.opapp.cn^
 @@||acs-m.koubei.com^
 @@||adtrack.xiaojukeji.com^
+@@||aiinput.shouji.sogou.com^
 @@||aligames.com^
 @@||api.installer.xiaomi.com^
 @@||api.look.163.com^
+@@||api.miui.security.xiaomi.com^
+@@||api.shouji.sogou.com^
 @@||apm-rum.inf.miui.com^
 @@||article.zlink.toutiao.com^
 @@||audid-api.taobao.com^
@@ -23,6 +26,7 @@
 @@||capi.jingjianx.vip^
 @@||ccc-x.jd.com^
 @@||cdn-msp*.jmdanjonproxy.xyz^
+@@||cloud.nikke-kr.com^
 @@||clouddrive-activity.uc.cn^
 @@||cnlogs.umeng.com^
 @@||cnlogs.umengcloud.com^
@@ -46,8 +50,10 @@
 @@||i.snssdk.com^
 @@||id-card.yun.cn^
 @@||id.uc.cn^
+@@||img.shouji.sogou.com^
 @@||img.ssl.msdk.qq.com^
 @@||imtt.dd.qq.com^
+@@||indivi-cdn-v6.shouji.sogou.com^
 @@||input.shouji.sogou.com^
 @@||ipassport.ele.me^
 @@||itunes.apple.com^
@@ -59,9 +65,10 @@
 @@||log.dailygn.com^
 @@||log.snssdk.com^
 @@||logupdate.avlyun.sec.miui.com^
-@@||m.sm.cn^
+@@||m.sm.cn^,denyallow=dns.m.sm.cn
 @@||mapi.bestpay.com.cn^
 @@||mcc.inf.miui.com^
+@@||miav-cse.avlyun.com^
 @@||mime.baidu.com^
 @@||moonton.cn^
 @@||moontonapp.com^
@@ -69,6 +76,7 @@
 @@||music.apple.com^
 @@||nracc.ele.me^
 @@||order.sm.cn^
+@@||pages-fast.m.taobao.com^
 @@||prod-chat-kimi.tos-cn-beijing.volces.com^
 @@||pull.yximgs.com^
 @@||px.ucweb.com^
@@ -80,6 +88,7 @@
 @@||s.click.*.com^
 @@||s2.kskwai.com^
 @@||saveu5-normal-lq.zijieapi.com^
+@@||sdkconf.avlyun.com^
 @@||second-floor-pro.pf.jd.com^
 @@||sfp.safe.baidu.com^
 @@||shopping.ele.me^
@@ -88,9 +97,10 @@
 @@||shuzilm.cn^
 @@||smartcard.apps.coloros.com^
 @@||snowflake.qq.com^
+@@||srv.android.shouji.sogou.com^
 @@||static.fengkongcloud.com^
 @@||szlong.weixin.qq.com^
-@@||tapapis.cn^
+@@||tapapis.cn^,denyallow=adn.tapapis.cn
 @@||tdid.m.qq.com^
 @@||tnc3-alisc1.snssdk.com^
 @@||toblog.ctobsnssdk.com^
@@ -98,14 +108,17 @@
 @@||tracking.miui.com^
 @@||ucus.ucweb.com^
 @@||uland.taobao.com^
+@@||update.avlyun.sec.miui.com^
 @@||user-auth-server.uc.cn^
 @@||v.110route.cn^
 @@||weather-api-cn.allawntech.com^
+@@||ws-keyboard.shouji.sogou.com^
 @@||www.iconfont.cn^
 @@||www.xn--sss604efuw.com^
 @@||xn--4gqu8tcnnope.com^
 @@||xn--4gqx1hgtfdmt.com^
 @@||xn--9swa.com^
+@@||xn--ehqx35aimmzwv.com^
 @@||xn--ehqx7tcnnope.com^
 @@||xn--osvr71goa.com^
 @@||xn--vhq3x51dn9bivas49nfps.com^
@@ -244,11 +257,13 @@
 ||adlaunch.moji.com^
 ||adm*.autoimg.cn^
 ||admobile.top^
+||adn-plus.com.cn^
 ||adn.tapapis.cn^
 ||adnetstatic.*^
 ||adproxy.autohome.com.cn^
 ||ads*-normal-hl.zijieapi.com^
 ||ads*.cj.sina.com.cn^
+||ads-vp5.xhscdn.com^
 ||ads.*^
 ||adsdk.*^
 ||adsdkapi.dxys.pro^
@@ -256,6 +271,7 @@
 ||adservice.kugou.com^
 ||adserviceretry.kglink.cn^
 ||adsfile.kugou.com^
+||adtrack.qianwen.com^
 ||adult-movie.bidobido.xyz^
 ||adv.api.mucfc.com^
 ||advertise.bczeducation.*^
@@ -300,7 +316,6 @@
 ||api-share.mob.com^
 ||api.e.kuaishou.cn^
 ||api.nn.ci^
-||api.sec.miui.com^
 ||api.sina.cn^
 ||api.ssp.xcultur.com^
 ||api.umengcn.org^
@@ -346,11 +361,13 @@
 ||baizlink.com^
 ||baolilei.vip^
 ||bc-ad-vod.zdmimg.com^
+||bcom.qq.e.com^
 ||bdvwityy.cc^
 ||bdxiguaimg.com^
 ||benniao666.com^
 ||ber3.xyz^
 ||bhgzwqy.top^
+||bid.shanghailingye.cn^
 ||bigdata.ssp.samsung.com^
 ||bikongzy.cn^
 ||biliapi.com^
@@ -366,6 +383,7 @@
 ||bootpreload.uve.weibo.com^
 ||bpmzabw.cn^
 ||bqg16.cc^
+||breeno.apps.coloros.com^
 ||browser.sentry-cdn.com^
 ||btebgl.xyz^
 ||buryingapi.xiaocantech.com^
@@ -383,6 +401,7 @@
 ||catdot.dianping.com^
 ||catfront.dianping.com^
 ||cbhdmir.cn^
+||ccsp-egmas.sf-express.com^
 ||cdn*-ads.redmagic.com^
 ||cdn-*.g52j7.com^
 ||cdn-recovery.autohome.com.cn^
@@ -402,9 +421,12 @@
 ||cisengai.top^
 ||cjjd14.com^
 ||click.oneplus.com^
+||clickc.admaster.com.cn^
 ||cloudflare-dns.com^
 ||coin-api.y5coin.com^
 ||collect.hupu.com^
+||com.bytedance.sdk.com^
+||com.qq.e.com^
 ||comfylink.com^
 ||compliance.tdos.qq.com^
 ||conf-darwin.xycdn.com^
@@ -423,6 +445,8 @@
 ||daqqd.com^
 ||data-sdk-uuid-log.d.meituan.net^
 ||data.mistat.intl.xiaomi.com^
+||data.pt.xiaomi.com^
+||data.sms.heytapmobi.com^
 ||dcloud.net.cn^
 ||deifei.com^
 ||dentsuchina.cn^
@@ -544,6 +568,7 @@
 ||frqzio.cn^
 ||fullstack.vip^
 ||fwmdafm.cn^
+||fxltsbl.com^
 ||fxqzaoa.cn^
 ||fybjmjx-jp.com^
 ||fyshvb.cn^
@@ -573,6 +598,7 @@
 ||gmtrf6.vip^
 ||gn5m0bnwzvkndnoygn.com^
 ||goblin.hupu.com^
+||goic.sf-express.com^
 ||goukaize.top^
 ||gqtbt.cn^
 ||grejskx.com^
@@ -616,7 +642,6 @@
 ||hx3m5vq.com^
 ||hxkyuwr1040.vip^
 ||hydlpcdn.cdn.huya.com^
-||i.meituan.com^
 ||i3fei057.top^
 ||i3oof030.top^
 ||iep53.vip^
@@ -748,6 +773,8 @@
 ||miaozhen.com^
 ||midea-file.oss-cn-hangzhou.aliyuncs.com^
 ||mitao99.cc^
+||miui-xiaomishop.retail.xiaomi.com^
+||miwuhuishou.com^
 ||mizism07.com^
 ||mjnbrt.xyz^
 ||mktm.jd.com^
@@ -768,6 +795,7 @@
 ||mpyisx.cn^
 ||mqwe01w.xyz^
 ||mt307.xyz^
+||muc.heytap.com^
 ||musl.nn.ci^
 ||muzy99.top^
 ||mv71.top^
@@ -793,6 +821,7 @@
 ||noi107.com^
 ||nourl.ubs.baidu.com^
 ||nouzhu.cn^
+||nptapi.mioffice.cn^
 ||nstool.laiqukankan.com^
 ||nstool.netease.com^
 ||nur.hupu.com^
@@ -808,9 +837,9 @@
 ||olybvun.cc^
 ||one.one.one.one^
 ||open-iflow.meizu.com^
-||open.douyin.com^
 ||open.e.kuaishou.*^
 ||open.kuaishouzt.com^
+||open.oppomobile.com^
 ||open.ximalaya.com^
 ||os.23v7m9.cc^
 ||oschina.net^
@@ -911,6 +940,7 @@
 ||sdk-log.partner.sm.cn^
 ||sdk.api.oaid.wocloud.cn^
 ||sdkapp.uve.weibo.com^
+||sdkfp.jd.com^
 ||sealaly.net^
 ||security.cloudflare-dns.com^
 ||seeye.cn^
@@ -985,6 +1015,7 @@
 ||tcahto.cn^
 ||td28ese.pro^
 ||tec73.com^
+||tencent-ssp.66mobi.com^
 ||tenekslu.com^
 ||tgd54.xyz^
 ||thacreks.com^
@@ -1011,6 +1042,7 @@
 ||tquzifwb.com^
 ||track-*.y5kfpt.com^
 ||track.ranfenghd.com^
+||track.xiachufang.com^
 ||tracking.india.miui.com^
 ||trh64a.top^
 ||trwa116u.xyz^
@@ -1023,6 +1055,7 @@
 ||tutu-movie-protect-test.ttwifi.net^
 ||txx99.top^
 ||tyc20202.com^
+||tydevice.com^
 ||tyromn.com^
 ||ua96.com^
 ||uaa010.com^
@@ -1031,6 +1064,7 @@
 ||ufueng.cn^
 ||ug-data.mihoyo.com^
 ||ug.qbimg.qq.com^
+||ugapi.alipay.com^
 ||ugfe111.top^
 ||ugsdk.cn^
 ||uisong.baidu.com^
@@ -1038,6 +1072,7 @@
 ||umlzk.xyz^
 ||ung73.top^
 ||unilog.wostore.cn^
+||union.eff.qq.com^
 ||uodoo.com^
 ||update.googleapis.com^
 ||uril6.com^
@@ -1060,7 +1095,6 @@
 ||vip.cqtnfs.com^
 ||vip.huijujiavip.com^
 ||vipfengfei.com^
-||virus-engine.sec.miui.com^
 ||vlion.cn^
 ||vmgikpw.com^
 ||vndleo.ruwww.cn^
@@ -1075,6 +1109,7 @@
 ||vtqccm.com^
 ||vxfedm.cn^
 ||vzxe2.com^
+||w2.gskwai.com^
 ||w7k.cn^
 ||wbqrfwlwri6.com^
 ||wcald72.xyz^
@@ -1126,7 +1161,6 @@
 ||xiaozhuowuxian.com^
 ||xicairencs.cn^
 ||xm849qx.pro^
-||xn--*.com^
 ||xtd36.top^
 ||xtu224.com^
 ||xxin97.com^
@@ -1182,6 +1216,7 @@
 ||zox3ue.com^
 ||zpoejv.top^
 ||zqtnm.cn^
+||zt.gifshow.com^
 ||zubo1139.com^
 ||zucow.com^
 ||zxhychina.com^
